@@ -14,7 +14,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract game project
-        run: unzip -o "APEX_STRIKE_MOBILE_BUILD.zip" -d .
+        run: unzip -o "APEX_STRIKE_MOBILE_BUILD(1).zip" -d .
 
       - name: Setup Java
         uses: actions/setup-java@v4
