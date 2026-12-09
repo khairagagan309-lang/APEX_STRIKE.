@@ -40,3 +40,5 @@ jobs:
           name: APEX-STRIKE-APK
           path: apex_strike_android/app/build/outputs/apk/debug/app-debug.apk
           
+- name: Accept Android SDK licenses
+  run: yes | sdkmanager --licenses
